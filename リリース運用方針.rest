@@ -222,5 +222,3 @@ github のアカウント登録を行う。
       - App Engine管理画面から前バージョンへ差し戻し
     * - その他
       - (空欄)
-
-※ http://cb.bbt757.com/cgi-bin/cbgrn/grn.cgi/workflow/view?fid=874&pid=25938 を再利用でもOK
