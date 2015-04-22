@@ -20,7 +20,9 @@ _以下、草案_
    * [[設計書サンプル]]
   * 開発
     - [[バージョン管理]]
-    - [hybris規約](https://wiki.hybris.com/display/general/Code+Quality) (ログインが必要)
+    - 規約など
+      * [Javaコーディング規約](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html)
+      * [hybris規約](https://wiki.hybris.com/display/general/Code+Quality) (ログインが必要)
   * [[テスト]]
   * [[リリース運用]]
   * [[バックアップ運用]]
