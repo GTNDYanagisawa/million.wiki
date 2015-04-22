@@ -21,7 +21,7 @@ _以下、草案_
   * 開発
     - [[バージョン管理]]
     - 規約など
-      * [Javaコーディング規約](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html)  
+      * [Google Java Style](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html)  
         ([日本語訳](http://kazurof.github.io/GoogleJavaStyle-ja/))
       * [hybris規約](https://wiki.hybris.com/display/general/Code+Quality) (ログインが必要)
   * [[テスト]]
