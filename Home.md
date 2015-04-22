@@ -17,22 +17,13 @@ _以下、草案_
        * PowerPointで作成
      * 基本設計書、詳細設計書
        * Excelで作成
-   * [[設計書]]
+   * [[設計書サンプル]]
   * 開発
     - [[バージョン管理]]
     - [hybris規約](https://wiki.hybris.com/display/general/Code+Quality) (ログインが必要)
   * [[テスト]]
   * [[リリース運用]]
-    * リリース手順
-      - リリースの承認フロー
-      - 手順
-      - 障害時の対応フロー
-        * rollback戦略など
-      - [import](https://github.com/GTNDYanagisawa/million/wiki/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E9%81%8B%E7%94%A8%E6%96%B9%E9%87%9D)
-  * バックアップ
-    * バックアップ運用方針
+  * [[バックアップ運用]]
   * 利用ツールなど
     * MovableType
     * [[Jenkins構築]]
-
-* [[質問]]
