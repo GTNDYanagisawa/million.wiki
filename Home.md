@@ -21,5 +21,9 @@ _以下、草案_
 
 ## ツール & Tips ##
 * [[hybris]]
-* [[MovableType]]
+* [[MySQL]]
+* [[Movable Type]]
+* [[GitHub]]
+* [[Jenkins]]
+* [[Vagrant]]
 * [[Jenkins構築]]
