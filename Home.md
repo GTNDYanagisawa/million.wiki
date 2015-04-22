@@ -21,7 +21,7 @@ _以下、草案_
   * 開発
     - [[バージョン管理]]
     - [[コーディング規約]]
-    - [[hybris規約]]
+    - [hybris規約](https://wiki.hybris.com/display/general/Code+Quality) (ログインが必要)
   * [[テスト]]
   * [[リリース運用]]
     * リリース手順
