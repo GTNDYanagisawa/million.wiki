@@ -1,11 +1,11 @@
 private cloud(ubuntu) でjenkins サーバーを立ち上げる
 
-今回使ったマシンのIPは 172.16.203.15 です。
+今回使ったマシンのIPは 172.16.xxx.xxx です。
 
 jenkinsサーバー へは ID:ubuntu PW:いつもの
 でログイン可能
 
-jenkins へは http://172.16.203.15:8080 へアクセス(ssh ubuntu@172.16.203.15)して
+jenkins へは http://172.16.xxx.xxx:8080 へアクセス(ssh ubuntu@172.16.xxx.xxx)して
 
  ID:ubuntu PW:いつもの
 
@@ -121,7 +121,7 @@ __________________________
     sudo apt-get install jenkins
 
   GUIを確認
-　 http://172.16.203.15:8080 へアクセスしてページを確認出来たらインストールは完了。
+　 http://172.16.xxx.xxx:8080 へアクセスしてページを確認出来たらインストールは完了。
 
  * 詳細設定
 
